@@ -1,0 +1,69 @@
+{
+  "room": {
+    "width": 800,
+    "height": 600
+  },
+  "furniture": [
+    {
+      "name": "Wardrobe",
+      "x": 73,
+      "y": 144,
+      "width": 150,
+      "height": 60,
+      "zHeight": "200",
+      "rotation": 0
+    },
+    {
+      "name": "Bedside Table",
+      "x": 303,
+      "y": 314,
+      "width": 45,
+      "height": 45,
+      "zHeight": "60",
+      "rotation": 0
+    },
+    {
+      "name": "Bed",
+      "x": 540,
+      "y": 275,
+      "width": 180,
+      "height": 200,
+      "zHeight": "55",
+      "rotation": 0
+    },
+    {
+      "name": "Study Table",
+      "x": 444,
+      "y": 111,
+      "width": 120,
+      "height": 70,
+      "zHeight": "75",
+      "rotation": 0
+    }
+  ],
+  "openings": [
+    {
+      "type": "door",
+      "wall": "bottom",
+      "position": 389,
+      "size": 90,
+      "openingHeight": "210"
+    },
+    {
+      "type": "window",
+      "wall": "left",
+      "position": 459,
+      "size": 120,
+      "openingHeight": "100",
+      "heightFromGround": "90"
+    },
+    {
+      "type": "window",
+      "wall": "right",
+      "position": 16,
+      "size": 120,
+      "openingHeight": "100",
+      "heightFromGround": "90"
+    }
+  ]
+}
